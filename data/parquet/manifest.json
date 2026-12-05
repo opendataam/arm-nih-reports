@@ -1,0 +1,1624 @@
+{
+  "format_version": 1,
+  "created_at": "2026-12-05T12:21:43.374491+00:00",
+  "source_database": {
+    "file": "arm_nih_reports.duckdb",
+    "size_bytes": 437006336,
+    "sha256": "d115d5362002410d7d54f255b4554566af68050c78a2248764d7ddb93afde871"
+  },
+  "compressed_database": {
+    "file": "arm_nih_reports.duckdb.zst",
+    "compression": "ZStandard",
+    "level": 19,
+    "size_bytes": 69920615,
+    "sha256": "ee7c1542a0131b543824d8f2979f3b62ed40188ddc1a441797132975652a2395"
+  },
+  "parquet_compression": "ZStandard",
+  "verification": "Exact two-way EXCEPT ALL comparison for every table and view",
+  "compression_ratio": 6.25,
+  "objects": [
+    {
+      "name": "dim_region",
+      "kind": "table",
+      "file": "dim_region.parquet",
+      "rows": 12,
+      "columns": [
+        {
+          "name": "region_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1128,
+      "sha256": "80c090c2738b961e68824e1311e7e901f44bcc55bd49549d8b9af9653f382e78",
+      "verified": true
+    },
+    {
+      "name": "dim_sex",
+      "kind": "table",
+      "file": "dim_sex.parquet",
+      "rows": 3,
+      "columns": [
+        {
+          "name": "sex_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 788,
+      "sha256": "747b77fdf9163f18ae9f8297da93aeaab83ce69c3bb748c62d286fa442fc741b",
+      "verified": true
+    },
+    {
+      "name": "dim_topic",
+      "kind": "table",
+      "file": "dim_topic.parquet",
+      "rows": 8,
+      "columns": [
+        {
+          "name": "topic_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1561,
+      "sha256": "1cc6df143d283aea238fd39c4acf58e1fff8ae77621d59c6ccf1f7b93db8d9a5",
+      "verified": true
+    },
+    {
+      "name": "dim_unit",
+      "kind": "table",
+      "file": "dim_unit.parquet",
+      "rows": 7,
+      "columns": [
+        {
+          "name": "unit_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_ru",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1109,
+      "sha256": "148b945e467311c4d6ce32f62e73635a23ad8084a29bb2f8b6e88da6f555604a",
+      "verified": true
+    },
+    {
+      "name": "expected_table",
+      "kind": "table",
+      "file": "expected_table.parquet",
+      "rows": 5632,
+      "columns": [
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "entry_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_number",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "printed_page",
+          "type": "INTEGER"
+        },
+        {
+          "name": "source_file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_page_number",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 58840,
+      "sha256": "b73d672e8b166caf4b7d12f7ea78950cc096ea34e10568032d9718e3bbb65ca9",
+      "verified": true
+    },
+    {
+      "name": "health_observation",
+      "kind": "table",
+      "file": "health_observation.parquet",
+      "rows": 1159281,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_label_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_inherited",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "period_date",
+          "type": "DATE"
+        },
+        {
+          "name": "region_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "age_group_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "qualifier",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_percent",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 4852579,
+      "sha256": "32f0de28e355776bbec48d9e89d072dfbde08ffebe6edbf3fd7476237617bf05",
+      "verified": true
+    },
+    {
+      "name": "meta_document",
+      "kind": "table",
+      "file": "meta_document.parquet",
+      "rows": 21,
+      "columns": [
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "description_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "description_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "description_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "description_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "publication_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "reference_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "period_source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_en",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 7899,
+      "sha256": "f39d39af46ad4be8a741c521ecb3c11f3920b945f92d3080e63d891fd4e12ce4",
+      "verified": true
+    },
+    {
+      "name": "meta_file",
+      "kind": "table",
+      "file": "meta_file.parquet",
+      "rows": 38,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "detected_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_page_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "original_filename",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "ext",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_official_translation",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "downloaded_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "local_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "characters",
+          "type": "INTEGER"
+        },
+        {
+          "name": "empty_text_pages",
+          "type": "INTEGER"
+        },
+        {
+          "name": "extraction_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "duplicate_of_file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_canonical",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 8161,
+      "sha256": "cdaddfffc9e894cf872f14f33dd40c3c5f729626d1800c5671eba8020666a6d5",
+      "verified": true
+    },
+    {
+      "name": "meta_language",
+      "kind": "table",
+      "file": "meta_language.parquet",
+      "rows": 3,
+      "columns": [
+        {
+          "name": "lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "name_native",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 576,
+      "sha256": "247728391621a2ed10c88172ecba5b49e81c72e2b196ad7ba397022a45f48ac3",
+      "verified": true
+    },
+    {
+      "name": "meta_page",
+      "kind": "table",
+      "file": "meta_page.parquet",
+      "rows": 43,
+      "columns": [
+        {
+          "name": "page_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "site_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "fetched_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "local_path",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 3888,
+      "sha256": "e2316a6ef3879e96a75d8fe3a36bc3727d8930a0e6bb66d4989492f2725e93d9",
+      "verified": true
+    },
+    {
+      "name": "meta_pdf_page",
+      "kind": "table",
+      "file": "meta_pdf_page.parquet",
+      "rows": 7693,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "width",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "height",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "rotation",
+          "type": "INTEGER"
+        },
+        {
+          "name": "text_direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "detected_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "n_lines",
+          "type": "INTEGER"
+        },
+        {
+          "name": "n_numeric_tokens",
+          "type": "INTEGER"
+        },
+        {
+          "name": "n_tables",
+          "type": "INTEGER"
+        },
+        {
+          "name": "needs_ocr",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 3016196,
+      "sha256": "73d951bcbd94285503a9b8a6037c8f65b4367b82cb42e493c91e8aeefb21bf9e",
+      "verified": true
+    },
+    {
+      "name": "meta_snapshot",
+      "kind": "table",
+      "file": "meta_snapshot.parquet",
+      "rows": 1,
+      "columns": [
+        {
+          "name": "fetched_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "name": "source_section",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "expected_documents",
+          "type": "INTEGER"
+        },
+        {
+          "name": "expected_files",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 1052,
+      "sha256": "6809b22338db29728ed72ec46dab2dadd97459c7720029eb398c1b007fe0f3b3",
+      "verified": true
+    },
+    {
+      "name": "qc_summary",
+      "kind": "table",
+      "file": "qc_summary.parquet",
+      "rows": 26,
+      "columns": [
+        {
+          "name": "check_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "details",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 1836,
+      "sha256": "432d1d89ab3479c01bc1156921a4f569cc8fea129d87b41cc99eb5f3d1d52bdc",
+      "verified": true
+    },
+    {
+      "name": "raw_numeric_token",
+      "kind": "table",
+      "file": "raw_numeric_token.parquet",
+      "rows": 1411209,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "token_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "raw_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "token_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "qualifier",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "x0",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "y0",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "x1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "y1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "mapping_status",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 13973389,
+      "sha256": "93e12097a1b27563915d252dce00f0118b747448728a60753d3a6a450ffb3a17",
+      "verified": true
+    },
+    {
+      "name": "raw_pdf_line",
+      "kind": "table",
+      "file": "raw_pdf_line.parquet",
+      "rows": 1799132,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "line_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bbox",
+          "type": "DOUBLE[]"
+        },
+        {
+          "name": "font_size",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "confidence",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "text_id",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 17583402,
+      "sha256": "a9ed14028c83433fa11f3165c365122b189a28dc0586fd35594ebffa05ffa3e5",
+      "verified": true
+    },
+    {
+      "name": "raw_table_cell",
+      "kind": "table",
+      "file": "raw_table_cell.parquet",
+      "rows": 3301079,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "text_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_number",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "value_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bbox",
+          "type": "DOUBLE[]"
+        },
+        {
+          "name": "is_header",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_measure",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "observation_mapped",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 23768581,
+      "sha256": "af2814721ea8321c0fbecebfc299f1687b217ee455f243af34c01925372fe2b0",
+      "verified": true
+    },
+    {
+      "name": "source_table",
+      "kind": "table",
+      "file": "source_table.parquet",
+      "rows": 7746,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "object_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_number",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "notes_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "notes_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_context_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extraction_method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "bbox",
+          "type": "DOUBLE[]"
+        },
+        {
+          "name": "n_rows",
+          "type": "INTEGER"
+        },
+        {
+          "name": "n_cols",
+          "type": "INTEGER"
+        },
+        {
+          "name": "n_numeric_cells",
+          "type": "INTEGER"
+        },
+        {
+          "name": "parse_status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "header_end_source_row",
+          "type": "INTEGER"
+        }
+      ],
+      "size_bytes": 278615,
+      "sha256": "3dd640d755b536baf18aeaa32bdf3b0125450f2c35edf81e9b4f223f22823667",
+      "verified": true
+    },
+    {
+      "name": "translation",
+      "kind": "table",
+      "file": "translation.parquet",
+      "rows": 50307,
+      "columns": [
+        {
+          "name": "text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reviewed",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 1703395,
+      "sha256": "ffe0d87ab99a4a77e7eed03ab213ce7c8f3f135870d7fad62f12db05f1dcccae",
+      "verified": true
+    },
+    {
+      "name": "translation_official_pair",
+      "kind": "table",
+      "file": "translation_official_pair.parquet",
+      "rows": 6686,
+      "columns": [
+        {
+          "name": "hy_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "en_text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pair_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "conflict_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_id_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_id_en",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 305149,
+      "sha256": "7fcb626e8fa0e9bfffde092ea6df488162ae2324a364b195ab5a61c77ca12350",
+      "verified": true
+    },
+    {
+      "name": "v_health_canonical",
+      "kind": "view",
+      "file": "v_health_canonical.parquet",
+      "rows": 611330,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_number",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_inherited",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "period_date",
+          "type": "DATE"
+        },
+        {
+          "name": "region_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "age_group_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "qualifier",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_percent",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "source_cell_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_link_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_canonical",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "publication_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "document_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_local_path",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 4816772,
+      "sha256": "cc9c34ae0800d7f4bf2dca6000c8d25a1a8a7722dcb767f6c0c669226c38764c",
+      "verified": true
+    },
+    {
+      "name": "v_health_observation",
+      "kind": "view",
+      "file": "v_health_observation.parquet",
+      "rows": 1159281,
+      "columns": [
+        {
+          "name": "table_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "page_number",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "table_number",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "topic_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "table_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "col_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "row_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "column_label_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "row_label_inherited",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "period_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "period_date",
+          "type": "DATE"
+        },
+        {
+          "name": "region_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "region_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sex_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "age_group_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_code",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "qualifier",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_percent",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "source_cell_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_link_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_canonical",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "publication_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "document_title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_local_path",
+          "type": "VARCHAR"
+        }
+      ],
+      "size_bytes": 8245951,
+      "sha256": "08304722303aaf983bb10436880e76760a40c034e7a9c60661f4dac29a747d4a",
+      "verified": true
+    },
+    {
+      "name": "v_numeric_coverage",
+      "kind": "view",
+      "file": "v_numeric_coverage.parquet",
+      "rows": 38,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "detected_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_canonical",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "numeric_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "observation_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "classified_table_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "figure_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "contents_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "unparsed_table_tokens",
+          "type": "BIGINT"
+        },
+        {
+          "name": "page_text_tokens",
+          "type": "BIGINT"
+        }
+      ],
+      "size_bytes": 2832,
+      "sha256": "dceefeed3129653b5ce588cf908c4aab74acfb1dcf3a05cc71aba6037fa5ff7d",
+      "verified": true
+    },
+    {
+      "name": "v_required_translation",
+      "kind": "view",
+      "file": "v_required_translation.parquet",
+      "rows": 22390,
+      "columns": [
+        {
+          "name": "text_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_text",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reviewed",
+          "type": "BOOLEAN"
+        }
+      ],
+      "size_bytes": 825524,
+      "sha256": "a02b399885cc7a7ecb443ecc5262c126f7162f3e23136a14c9daa803776fb35c",
+      "verified": true
+    },
+    {
+      "name": "v_sources",
+      "kind": "view",
+      "file": "v_sources.parquet",
+      "rows": 38,
+      "columns": [
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "document_id",
+          "type": "INTEGER"
+        },
+        {
+          "name": "family",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "publication_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "reference_year",
+          "type": "INTEGER"
+        },
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "detected_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "is_official_translation",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "is_canonical",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "duplicate_of_file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "original_filename",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "size_bytes",
+          "type": "BIGINT"
+        },
+        {
+          "name": "sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "local_path",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "page_count",
+          "type": "INTEGER"
+        },
+        {
+          "name": "characters",
+          "type": "INTEGER"
+        },
+        {
+          "name": "empty_text_pages",
+          "type": "INTEGER"
+        },
+        {
+          "name": "title_hy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_en",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "title_ru",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "extracted_pages",
+          "type": "BIGINT"
+        },
+        {
+          "name": "parsed_tables",
+          "type": "BIGINT"
+        },
+        {
+          "name": "observations",
+          "type": "BIGINT"
+        }
+      ],
+      "size_bytes": 9411,
+      "sha256": "b25619b76db1105047181bfa5850ad82756dbde0d74aa1a70acee39c0835a74b",
+      "verified": true
+    },
+    {
+      "name": "v_translation_coverage",
+      "kind": "view",
+      "file": "v_translation_coverage.parquet",
+      "rows": 2,
+      "columns": [
+        {
+          "name": "source_lang",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "texts",
+          "type": "BIGINT"
+        },
+        {
+          "name": "translated_hy",
+          "type": "BIGINT"
+        },
+        {
+          "name": "translated_en",
+          "type": "BIGINT"
+        },
+        {
+          "name": "translated_ru",
+          "type": "BIGINT"
+        },
+        {
+          "name": "reviewed",
+          "type": "BIGINT"
+        }
+      ],
+      "size_bytes": 1022,
+      "sha256": "781503cc3f856f4bd193247e5c4921fafdde30c4ed615697b80ed943159ad0bb",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+[
+  {
+    "page_id": "section",
+    "document_id": null,
+    "site_lang": "am",
+    "url": "https://nih.am/am/subdivisions/health_analytical_center?block=statistical_yearbooks",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "6521375d6e251fb58ef4c8504bee3a811fc32c74ac2741c7821bca71f20724a4",
+    "local_path": "data/raw/pages/section_am.html"
+  },
+  {
+    "page_id": "0184_am",
+    "document_id": 184,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/184/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "ea6f17d226ea64401c5b65783874b39688236a636324c952010ab6dc79cacb81",
+    "local_path": "data/raw/pages/0184_am.html"
+  },
+  {
+    "page_id": "0184_en",
+    "document_id": 184,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/184/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "4ea2bcf1b85520ba8b50900648d3685ef5a8a83782827ee3d739ed976b5311a8",
+    "local_path": "data/raw/pages/0184_en.html"
+  },
+  {
+    "page_id": "0183_am",
+    "document_id": 183,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/183/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "1291eaed0f045062e72f122da159723d710391513a94d69ef508bfbcaa683256",
+    "local_path": "data/raw/pages/0183_am.html"
+  },
+  {
+    "page_id": "0183_en",
+    "document_id": 183,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/183/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "c5438511cb5f7672ba8e5b95da7282e80b7c6a82d15a50e148d441f512ba9d32",
+    "local_path": "data/raw/pages/0183_en.html"
+  },
+  {
+    "page_id": "0179_am",
+    "document_id": 179,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/179/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "0d307320f1c6e0f2d63af455184efa8147499d5dd1a0ea5e9ad96fb17f4b47f5",
+    "local_path": "data/raw/pages/0179_am.html"
+  },
+  {
+    "page_id": "0179_en",
+    "document_id": 179,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/179/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "6f873d9cdcfb285a121f6b6a3493cec9c5f769df00f1adba30d80e6cab59dbdd",
+    "local_path": "data/raw/pages/0179_en.html"
+  },
+  {
+    "page_id": "0178_am",
+    "document_id": 178,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/178/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "69bb09be2832f414cb568730ba6b1eacb6fce8ad82c0e1836b71fa00a1fd9d14",
+    "local_path": "data/raw/pages/0178_am.html"
+  },
+  {
+    "page_id": "0178_en",
+    "document_id": 178,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/178/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "58307a03017aec8dbf1371b8e64f5e56f03352b77573e0dffbd234a9a12d4482",
+    "local_path": "data/raw/pages/0178_en.html"
+  },
+  {
+    "page_id": "0177_am",
+    "document_id": 177,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/177/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "cb85a13b88322ef5a37b4145bd57ff8e8fd379f5ac9661a29fb65eaa9042354a",
+    "local_path": "data/raw/pages/0177_am.html"
+  },
+  {
+    "page_id": "0177_en",
+    "document_id": 177,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/177/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "c137b9d99e19a84d0a7ba87447fcafd35fdf3b4a6e8b1663ee5753b924f87443",
+    "local_path": "data/raw/pages/0177_en.html"
+  },
+  {
+    "page_id": "0173_am",
+    "document_id": 173,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/173/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "75e5705f37f2f6db20564e0753876bd420ebb6eeb378549f71443f148c712e6b",
+    "local_path": "data/raw/pages/0173_am.html"
+  },
+  {
+    "page_id": "0173_en",
+    "document_id": 173,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/173/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "6b8be0a7593e87ca40b00f8e2f27a11485949ca4fd5183fb0a2ef4fa8652d904",
+    "local_path": "data/raw/pages/0173_en.html"
+  },
+  {
+    "page_id": "0172_am",
+    "document_id": 172,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/172/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "59a7d4ac53e13b850d8dde84abe34cae19d35ac70acab81ddcc9ed65ae41dbce",
+    "local_path": "data/raw/pages/0172_am.html"
+  },
+  {
+    "page_id": "0172_en",
+    "document_id": 172,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/172/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "25a4b5f733eaf0dd67b309f4aaf0f63dcf09e2d5c0675664a8e920d6e687f64a",
+    "local_path": "data/raw/pages/0172_en.html"
+  },
+  {
+    "page_id": "0168_am",
+    "document_id": 168,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/168/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "dfb591dde639458cc1c6372599e343391d6735435c61248677fd6d2dfcfcfb38",
+    "local_path": "data/raw/pages/0168_am.html"
+  },
+  {
+    "page_id": "0168_en",
+    "document_id": 168,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/168/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "43680101d300e93b1dd039815ee0fc57853d6f5c06e68914006666c0eea0d8a6",
+    "local_path": "data/raw/pages/0168_en.html"
+  },
+  {
+    "page_id": "0165_am",
+    "document_id": 165,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/165/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "7caaf3a20e0a46f74c2869323a4bb2c1981c0c79b1709e78a40c94dcfe9bc872",
+    "local_path": "data/raw/pages/0165_am.html"
+  },
+  {
+    "page_id": "0165_en",
+    "document_id": 165,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/165/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "f2f3797cc8c7357df5de1e67489bedafefc07eb0a11fafe94115d3271ab363e1",
+    "local_path": "data/raw/pages/0165_en.html"
+  },
+  {
+    "page_id": "0161_am",
+    "document_id": 161,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/161/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "f6a08753a69d7488556fc78389ed186020cd0eab5914eca32ea17c0163c5b3c2",
+    "local_path": "data/raw/pages/0161_am.html"
+  },
+  {
+    "page_id": "0161_en",
+    "document_id": 161,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/161/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "2686292fb86fc45f3b104466fde450b549f271d34f11dc87fde7a2d4a4901c6f",
+    "local_path": "data/raw/pages/0161_en.html"
+  },
+  {
+    "page_id": "0159_am",
+    "document_id": 159,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/159/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "85156d0a601bb2842e83082b41fab8b70e77974737448bd2793c9d1d5aef44a7",
+    "local_path": "data/raw/pages/0159_am.html"
+  },
+  {
+    "page_id": "0159_en",
+    "document_id": 159,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/159/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "e5db72ee79cafec8f202115f59e86864316bba15a578c86230c97a4066a050c9",
+    "local_path": "data/raw/pages/0159_en.html"
+  },
+  {
+    "page_id": "0153_am",
+    "document_id": 153,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/153/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "9d1af7e393c69af07713ffa87c2143bfd5cc404efcbd03af28039b86b61ced78",
+    "local_path": "data/raw/pages/0153_am.html"
+  },
+  {
+    "page_id": "0153_en",
+    "document_id": 153,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/153/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "7f5b92a6a8aad259b77cfbc6ff69e812fc53c87cdc8a1eab6d8a066ba61f9fcb",
+    "local_path": "data/raw/pages/0153_en.html"
+  },
+  {
+    "page_id": "0154_am",
+    "document_id": 154,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/154/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "0fdbc59d7a673b53b8867182969d8cc55680e937262e2ea8ba9d02920709acfe",
+    "local_path": "data/raw/pages/0154_am.html"
+  },
+  {
+    "page_id": "0154_en",
+    "document_id": 154,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/154/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "37ee3c5943b7426020582c14bcba1e9a2207ec3a51a6e1d2ce1d852cf9a2a936",
+    "local_path": "data/raw/pages/0154_en.html"
+  },
+  {
+    "page_id": "0140_am",
+    "document_id": 140,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/140/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "6b2275e87b28c787bf515267c52bfb1407938c8b979ebe0ab91d2dc51fad0d19",
+    "local_path": "data/raw/pages/0140_am.html"
+  },
+  {
+    "page_id": "0140_en",
+    "document_id": 140,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/140/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "51701a2ce38d77c0e3700965ded604d97e551b70d2f3f99cf231c85e03410451",
+    "local_path": "data/raw/pages/0140_en.html"
+  },
+  {
+    "page_id": "0120_am",
+    "document_id": 120,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/120/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "803bcd84ee1b23c479a724b135156079ec8e4a4a510578c9c12a28b2d78e47eb",
+    "local_path": "data/raw/pages/0120_am.html"
+  },
+  {
+    "page_id": "0120_en",
+    "document_id": 120,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/120/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "29ce19adc7cd429625412c4f0e54ff8b4d178186883163f0516197b620d5a447",
+    "local_path": "data/raw/pages/0120_en.html"
+  },
+  {
+    "page_id": "0102_am",
+    "document_id": 102,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/102/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "274f273997ea407e2509974e6eb17159b3418ca5cda9dfb26f80ecb9be2a7e05",
+    "local_path": "data/raw/pages/0102_am.html"
+  },
+  {
+    "page_id": "0102_en",
+    "document_id": 102,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/102/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "178ef70ae66a339e78be002e43c21f89b797598573310a679a1035bf2b2c56b4",
+    "local_path": "data/raw/pages/0102_en.html"
+  },
+  {
+    "page_id": "0078_am",
+    "document_id": 78,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/78/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "dd2ba12a67857bf1cd9b3d5a270825b0d144eed0a9b8f74bdc3d3cf5ba725105",
+    "local_path": "data/raw/pages/0078_am.html"
+  },
+  {
+    "page_id": "0078_en",
+    "document_id": 78,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/78/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "3a75a4345cfd4592ad4cbdd1bde21660f4d5ba3a65c398e4881b8b9a380eda4d",
+    "local_path": "data/raw/pages/0078_en.html"
+  },
+  {
+    "page_id": "0004_am",
+    "document_id": 4,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/4/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "cc6d190d727fb46d868ba9015f64c7737a6aec70db669c9579fde16c4fabcbf1",
+    "local_path": "data/raw/pages/0004_am.html"
+  },
+  {
+    "page_id": "0004_en",
+    "document_id": 4,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/4/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "b8afb56293124075a4c5eefe7a9cc5da39642bc7cf0b4bf4d356a9df19d4b580",
+    "local_path": "data/raw/pages/0004_en.html"
+  },
+  {
+    "page_id": "0003_am",
+    "document_id": 3,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/3/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "a3a8d940def6e54d6fde16a23bca0b88ab4f26ac99845daacd233542f55c0a85",
+    "local_path": "data/raw/pages/0003_am.html"
+  },
+  {
+    "page_id": "0003_en",
+    "document_id": 3,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/3/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "c596d6d025a878447b97d654bb704ec277da4fbc20347f76a47114afcc9a0903",
+    "local_path": "data/raw/pages/0003_en.html"
+  },
+  {
+    "page_id": "0002_am",
+    "document_id": 2,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/2/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "a2354b6ff8b3dfb19f5e9bff19cfa81f0cd9d6badfcdf1077269b108b3fabe32",
+    "local_path": "data/raw/pages/0002_am.html"
+  },
+  {
+    "page_id": "0002_en",
+    "document_id": 2,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/2/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "6c029fdd801ca23b24ad7fb30c1fadd17d9558e0112b2c8940bd757d01d87ac0",
+    "local_path": "data/raw/pages/0002_en.html"
+  },
+  {
+    "page_id": "0001_am",
+    "document_id": 1,
+    "site_lang": "am",
+    "url": "https://nih.am/am/statistical_yearbooks/1/am",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "d0a0b255182c54855eede7f6bc320adf0762708156ad0be0495314b66aaf6a7a",
+    "local_path": "data/raw/pages/0001_am.html"
+  },
+  {
+    "page_id": "0001_en",
+    "document_id": 1,
+    "site_lang": "en",
+    "url": "https://nih.am/am/statistical_yearbooks/1/en",
+    "fetched_at": "2026-12-05T07:25:58.085977+00:00",
+    "sha256": "cb1b7a9d8a8a68a1aec3d656cc1595aae2c076fefa6d498a09a86eeaeaafeeaf",
+    "local_path": "data/raw/pages/0001_en.html"
+  }
+]

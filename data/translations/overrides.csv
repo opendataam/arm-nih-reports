@@ -1,0 +1,54 @@
+text_id,source_lang,source_text,hy,en,ru,method,reviewed
+,hy,ՀԱՅԱՍՏԱՆ,ՀԱՅԱՍՏԱՆ,Armenia,Армения,manual_override,true
+,hy,Երևան,Երևան,Yerevan,Ереван,manual_override,true
+,hy,Արագածոտն,Արագածոտն,Aragatsotn,Арагацотн,manual_override,true
+,hy,Արարատ,Արարատ,Ararat,Арарат,manual_override,true
+,hy,Արմավիր,Արմավիր,Armavir,Армавир,manual_override,true
+,hy,Գեղարքունիք,Գեղարքունիք,Gegharkunik,Гегаркуник,manual_override,true
+,hy,Լոռի,Լոռի,Lori,Лори,manual_override,true
+,hy,Կոտայք,Կոտայք,Kotayk,Котайк,manual_override,true
+,hy,Շիրակ,Շիրակ,Shirak,Ширак,manual_override,true
+,hy,Սյունիք,Սյունիք,Syunik,Сюник,manual_override,true
+,hy,Վայոց Ձոր,Վայոց Ձոր,Vayots Dzor,Вайоц Дзор,manual_override,true
+,hy,Տավուշ,Տավուշ,Tavush,Тавуш,manual_override,true
+,hy,ընդամենը,ընդամենը,total,всего,manual_override,true
+,hy,քաղաք,քաղաք,urban,город,manual_override,true
+,hy,գյուղ,գյուղ,rural,село,manual_override,true
+,hy,արական,արական,male,мужской,manual_override,true
+,hy,իգական,իգական,female,женский,manual_override,true
+,hy,տղամարդ,տղամարդ,male,мужчины,manual_override,true
+,hy,կին,կին,female,женщины,manual_override,true
+,hy,Տարիներ,Տարիներ,Years,Годы,manual_override,true
+,hy,Հիվանդություն,Հիվանդություն,Disease,Заболевание,manual_override,true
+,hy,Հիվանդություններ,Հիվանդություններ,Diseases,Заболевания,manual_override,true
+,hy,Չարորակ նորագոյացություններ,Չարորակ նորագոյացություններ,Malignant neoplasms,Злокачественные новообразования,manual_override,true
+,en,Malignant neoplasms,Չարորակ նորագոյացություններ,Malignant neoplasms,Злокачественные новообразования,manual_override,true
+,hy,Արյան շրջանառության համակարգի հիվանդություններ,Արյան շրջանառության համակարգի հիվանդություններ,Diseases of the circulatory system,Болезни системы кровообращения,manual_override,true
+,en,Diseases of the circulatory system,Արյան շրջանառության համակարգի հիվանդություններ,Diseases of the circulatory system,Болезни системы кровообращения,manual_override,true
+,hy,Մշտական բնակչություն,Մշտական բնակչություն,Resident population,Постоянное население,manual_override,true
+,en,Resident population,Մշտական բնակչություն,Resident population,Постоянное население,manual_override,true
+,hy,Ընդամենը,Ընդամենը,Total,Всего,manual_override,true
+,hy,ԸՆԴԱՄԵՆԸ,ԸՆԴԱՄԵՆԸ,Total,Всего,manual_override,true
+,en,Total,Ընդամենը,Total,Всего,manual_override,true
+,hy,Կանայք,Կանայք,Women,Женщины,manual_override,true
+,hy,Տղամարդիկ,Տղամարդիկ,Men,Мужчины,manual_override,true
+,en,Male,Արական,Male,Мужской,manual_override,true
+,en,Female,Իգական,Female,Женский,manual_override,true
+,en,Urban,Քաղաքային,Urban,Городское население,manual_override,true
+,en,Rural,Գյուղական,Rural,Сельское население,manual_override,true
+,en,Armenia,Հայաստան,Armenia,Армения,manual_override,true
+,en,Yerevan,Երևան,Yerevan,Ереван,manual_override,true
+,en,Aragatsotn,Արագածոտն,Aragatsotn,Арагацотн,manual_override,true
+,en,Ararat,Արարատ,Ararat,Арарат,manual_override,true
+,en,Armavir,Արմավիր,Armavir,Армавир,manual_override,true
+,en,Gegharkunik,Գեղարքունիք,Gegharkunik,Гегаркуник,manual_override,true
+,en,Lori,Լոռի,Lori,Лори,manual_override,true
+,en,Kotayk,Կոտայք,Kotayk,Котайк,manual_override,true
+,en,Shirak,Շիրակ,Shirak,Ширак,manual_override,true
+,en,Syunik,Սյունիք,Syunik,Сюник,manual_override,true
+,en,Vayots Dzor,Վայոց Ձոր,Vayots Dzor,Вайоц Дзор,manual_override,true
+,en,Tavush,Տավուշ,Tavush,Тавуш,manual_override,true
+,hy,բ.ա.,բ.ա.,Absolute value,Абсолютное значение,manual_override,true
+,hy,հ.ա.,հ.ա.,Relative value,Относительное значение,manual_override,true
+,en,Absolute value,Բացարձակ արժեք,Absolute value,Абсолютное значение,manual_override,true
+,en,Relative value,Հարաբերական արժեք,Relative value,Относительное значение,manual_override,true

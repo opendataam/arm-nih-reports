@@ -1,0 +1,38 @@
+[project]
+name = "arm-nih-reports"
+version = "0.1.0"
+description = "Reproducible trilingual DuckDB database of health statistical yearbooks published by Armenia's National Institute of Health"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "google-auth>=2.0",
+    "lxml>=5.0",
+    "pymupdf>=2.2,<2.3",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5"]
+notebook = [
+    "ipykernel>=6",
+    "jupyterlab>=4",
+    "matplotlib>=3.8",
+    "nbclient>=0.10",
+    "nbformat>=5.9",
+    "pandas>=2.0",
+]
+
+[project.scripts]
+arm-nih-reports = "arm_nih_reports.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
